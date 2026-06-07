@@ -88,3 +88,5 @@ Contributions welcome! Please open an issue or PR.
 [MIT](LICENSE)
 
 <!-- history: 2026-06-03 -->
+
+<!-- history: 2026-06-07 -->
